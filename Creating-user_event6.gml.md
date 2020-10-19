@@ -70,14 +70,14 @@ This event follows a specific template, too:
 ```
 //...
 case EN_EVENT.SET_ATTACK:
-                with (obj_stage_main) {
-                	switch (other.attack) {
-                		case AT_JAB:
-                			//Put attack data here!
-                		break
-                	}
-                }
+    with (obj_stage_main) {
+        switch (other.attack) {
+            case AT_JAB:
+               //Put attack data here!
             break;
+        }
+    }
+break;
 //...
 ```
 
