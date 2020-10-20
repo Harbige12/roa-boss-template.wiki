@@ -9,7 +9,7 @@ Let's look at the template file in this repository.
 ## Enums
 Enums are a special type of variable that associates an integer value with a word. They are meant to make the code more readable. They look like this:
 
-```
+```gml
 enum ENUM {
 VALUE1,
 VALUE2,
@@ -50,7 +50,7 @@ To start, here are the enums in this template:
 
 ## The switch statement
 Everything runs inside of a switch statement that goes as follows:
-```
+```gml
 switch (enem_id) {
     case EN.YOUR_ENEMY_1:
         switch (art_event) {
@@ -67,7 +67,7 @@ Each enemy ID comes from the EN enum and each enemy ID case comes has another sw
 Due to the way Rivals handles attacks, I had to cheat it a bit. Each attack comes from the main stage object, but different enemies can have different attacks with the same index! So that means two enemies can have an AT_JAB attack index, and each enemy gains 50 attacks. Tons of possibilities!
 
 This event follows a specific template, too:
-```
+```gml
 //...
 case EN_EVENT.SET_ATTACK:
     with (obj_stage_main) {
