@@ -34,7 +34,7 @@ To start, here are the enums in this template:
         * **CUSTOM**: Allows for custom targeting, but it needs to be coded.
 
 * EN_EVENT
-    * This enum is for each event called as an argument in user_event6.gml, that argument being the `art_event` variable. Each value is called differently. *Absolutely do not edit this enum.** 
+    * This enum is for each event called as an argument in user_event6.gml, that argument being the `art_event` variable. Each value is called differently. **Absolutely do not edit this enum.** 
         * **INIT**: Variable initialization.
         * **ANIMATION**: Animation calls. Called after UPDATE.
         * **PRE_DRAW**: Draw calls behind the sprite.
