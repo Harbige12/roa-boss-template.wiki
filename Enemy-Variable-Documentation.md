@@ -83,7 +83,7 @@ Variable              | Description
 
 # Attack Attributes
 The attack indexes all have variables. They follow the same naming principle as attack grid and hitbox grid indexes, only they are lowercase. So `AG_WINDOW_TYPE` would be `ag_window_type[window]`, and `HG_TYPE` would be `hg_type[hbox_num]`.
-**NOTE: These should be used in place of the `get_attack_value`, `get_window_value`, and `get_hitbox_value` functions as these will not work.**
+**NOTE: These should be used in place of the `get_attack_value()`, `get_window_value()`, and `get_hitbox_value()` functions as these will not work.**
 
 Variable              | Description
 --------------------  | -----------
