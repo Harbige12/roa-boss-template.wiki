@@ -1,8 +1,8 @@
 # Introduction
 This page will introduce some of the concepts for the stage part of the template.
 
-# The code
-The stage has some variables. 
+# Variables
+The stage has some variables to keep track of.
 
 ## Important
 You can initialize these in user_event1.gml and edit them in user_event2.gml
@@ -41,3 +41,32 @@ Variable              | Description
 `in_training`          | Set to true if training mode is detected. Lives will not count and the battle will hang at the end when in training mode.
 `active_enemy`          | When set to true, this enemy is shown on the HUD. Only applies when `enemy_health_hud_mode` is 0 or 2.
 `active_enemy_timer`          | The amount of time this enemy is shown on the HUD.
+
+# Logic
+If you want to create an enemy at the start of the battle, create a stage marker in-game and spawn it like this (replace [marker_num] with your marker):
+
+```gml
+//(user_event1.gml)
+create_enemy(get_marker_x([marker_num]), get_marker_y([marker_num]), [enemy_id]) //Replace enemy_id with the enemy ID you want.
+```
+
+If you want an enemy to spawn at a certain time, create a stage marker in-game and spawn it like this (replace [marker_num] with your marker):
+
+```gml
+//(user_event2.gml)
+if (get_gameplay_time() == [YOUR_TIME]) //Replace with the time you want.
+    create_enemy(get_marker_x([marker_num]), get_marker_y([marker_num]), [enemy_id]) //Replace enemy_id with the enemy ID you want.
+```
+
+When the enemy is killed, it doesn't end the match at all. This is for things like multi phase bosses and enemy rushes.
+
+If you want to have the match end after defeating a boss, do this:
+
+```gml
+//(user_event6.gml), under DEATH event
+obj_stage_main.end_battle = true //If you want it to end immediately
+//OR
+obj_stage_main.end_battle_cooldown = 60 //If you want it to end after 60 frames. Make sure this runs once.
+```
+
+How the boss battle will go is up to you. Get creative!
