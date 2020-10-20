@@ -37,4 +37,5 @@ You can reference `obj_stage_main.is_hard_mode` here, too.
 You can still use the Hitbox Helper tool on the RoA Website or RoABox to make your attacks. I tried to make it similar to player attacks for this reason.
 
 [[Rivals Workshop Helper|https://github.com/dfornace/workshophelper]]
+
 [[RoABox|https://fudgepop01.github.io/RoABox/]]
