@@ -19,7 +19,7 @@ That means if `sprite_name` is equal to "myenemy" the idle sprite strip would be
 
 These are absolutely required sprites for every enemy, otherwise you'll see the "X" sprite for the specified action.
 
-When `enemy_class` is 0: //grounded
+When `enemy_class` is 0 (grounded)
 
 * idle
 * walkturn
@@ -27,7 +27,7 @@ When `enemy_class` is 0: //grounded
 * land
 * hurt
 
-When `enemy_class` is 1: //aerial
+When `enemy_class` is 1: (aerial)
 
 * idle
 * walkturn
