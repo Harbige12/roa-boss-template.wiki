@@ -59,6 +59,7 @@ Variable              | Description
 --------------------  | -----------
 `char_height`           | The height of this enemy.
 `char_name`    | The name of this enemy.
+`sprite_name`           | The prefix for the sprites belonging to this enemy.
 `char_icon`    | The icon for this enemy to display on the HUD. Only applies if the stage's `enemy_health_hud_mode` is 0 or 2.
 `char_arrow`           | The arrow graphic associated with this sprite. Only applies if the stage's `enemy_health_hud_mode` is 1 or 2.
 `char_healthbar`          | The healthbar graphic associated with this sprite. Only applies if the stage's `enemy_health_hud_mode` is 1 or 2.
