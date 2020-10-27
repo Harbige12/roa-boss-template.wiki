@@ -28,7 +28,7 @@ Something like this (replace [attack] and [hbox_num]):
 ```gml
 var hitb = create_hitbox([attack], [hbox_num], round(x), round(y));
 if not "hit_owner" in hitb hitb.hit_owner = id;
-f not "team" in hitb hitb.team = team;
+if not "team" in hitb hitb.team = team;
 ```
 
 # Updating attacks
