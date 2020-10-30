@@ -12,6 +12,10 @@ Variable              | Description
 `view_follow`           | A ds_list keeping track of the objects to keep in view. Use the ds_list functions to manage this variable.
 `view_focus`           | An override to view_follow. If this value is not `noone`, the camera will only follow this object.
 `end_battle`           | If true, the match will end and check which player has the most damage.
+`end_battle_cooldown`           | A value greater than 0 will end the battle after this many frames have passed.
+`lost_battle`           | If true, the match will count as a loss if `end_battle` is true.
+`player_bonus_default_on`           | Default achievements will show if this is true. If false, default achievements will not show.
+`player_bonus_extra`           | An array of lightweight objects that contains bonus data. See the associated page for more details.
 `hud_healthbar_spr`           | The healthbar sprite. Only applies when the boss has health.
 `hud_healthbar_back_spr`    | The healthbar sprite's back layer. Only applies when the boss has health.
 `hud_bossbar_yoffset`    | The Y coordinate from the top of the screen to start drawing healthbars.
