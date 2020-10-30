@@ -3,6 +3,7 @@
 [[Getting Started|Getting Started]]
 
 [[Stage Scripting|Stage Scripting]]
+* [[Bonus Scripting|Bonus Scripting]]
 
 [[Enemy Scripting|Enemy Scripting]]
 
