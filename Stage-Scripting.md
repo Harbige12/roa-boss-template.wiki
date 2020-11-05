@@ -47,6 +47,14 @@ Variable              | Description
 `active_enemy_timer`          | The amount of time this enemy is shown on the HUD.
 
 # Logic
+In order to spawn an enemy correctly, this new #define has to be put somewhere in user_event1 or user_event2 to properly spawn the enemy:
+```gml
+#define create_enemy(spawn_x, spawn_y, enemyID)
+var e = instance_create(spawn_x, spawn_y, "obj_stage_article", 6);
+e.spawn_variables[0] = enemyID;
+return e;
+```
+
 If you want to create an enemy at the start of the battle, create a stage marker in-game and spawn it like this (replace [marker_num] with your marker):
 
 ```gml
