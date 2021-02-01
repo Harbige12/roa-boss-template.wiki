@@ -2,6 +2,8 @@
 
 [[Getting Started|Getting Started]]
 
+[[Using my custom healthbar|Using my custom healthbar]]
+
 [[Stage Scripting|Stage Scripting]]
 * [[Bonus Scripting|Bonus Scripting]]
 
